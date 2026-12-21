@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T01:13:03.823Z",
+ "updatedAt": "2026-12-21T01:24:10.129Z",
  "brokers": {
   "外為どっとコム": {
    "results": [
@@ -142,7 +142,7 @@
    ]
   },
   "みんなのFX": {
-   "error": "fetch failed"
+   "error": "HTTP 503"
   },
   "トライオートFX": {
    "results": [
